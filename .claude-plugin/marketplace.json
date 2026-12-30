@@ -1,0 +1,20 @@
+{
+  "name": "login-for-ai",
+  "description": "Login for AI for Claude: Claude asks, the Login for AI browser extension signs in, and Claude never sees the password.",
+  "owner": {
+    "name": "Minosin AB",
+    "email": "admin@minosin.com",
+    "url": "https://loginforai.com/?source=claude-plugin"
+  },
+  "plugins": [
+    {
+      "name": "login-for-ai",
+      "source": "./",
+      "description": "Let Claude sign in to websites through the Login for AI browser extension, which fills the form from your encrypted vault so Claude never sees the password.",
+      "version": "1.0.0",
+      "homepage": "https://loginforai.com/blog/how-to-make-claude-log-in-to-websites?source=claude-plugin",
+      "category": "security",
+      "keywords": ["password-manager", "login", "sign-in", "claude-in-chrome"]
+    }
+  ]
+}
