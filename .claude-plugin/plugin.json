@@ -9,7 +9,7 @@
     "url": "https://loginforai.com/?source=claude-plugin"
   },
   "homepage": "https://loginforai.com/blog/how-to-make-claude-log-in-to-websites?source=claude-plugin",
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://github.com/minosin/loginforai-claude-plugin#readme",
   "supportUrl": "https://loginforai.com/support?source=claude-plugin",
   "privacyPolicyUrl": "https://loginforai.com/privacy",
